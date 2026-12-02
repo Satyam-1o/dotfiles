@@ -1,0 +1,5 @@
+[user]
+	email = satyam312004@gmail.com
+	name = Satyam-1o
+[credential]
+	helper = store --file ~/.git-credentials

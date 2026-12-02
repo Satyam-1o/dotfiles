@@ -1,0 +1,138 @@
+{
+    // "$schema": "https://github.com",
+    "logo": {
+        "type": "auto",
+        "source": "~/.config/fastfetch/dragonfly.txt",
+        "position": "left",
+        "width" : 35,
+        "padding": {
+            "top": 2,
+            "left": 2,
+            "right": 2,
+            "bottom": 2
+        },
+        "color": {
+            "1": "#7eb8cf"
+        }
+    },
+    "color": {
+        "1": "#eed49f",
+        "2": "#e5c890",
+        "6": "#f5a97f",
+        "7": "#fab387",
+        "8": "#f9e2af",
+        "9": "#ef9f76"
+    },
+    "display": {
+        "stat": false,
+        "size": {
+            "binaryPrefix": "jedec"
+        },
+        "separator": " "
+    },
+    "modules": [
+        "break",
+        "break",
+        {
+            "type": "os",
+            "key": "╭─  ",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "kernel",
+            "key": "├─",
+            "format": "{1} {2}",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "packages",
+            "key": "├─  ",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "de",
+            "key": "├─",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "wm",
+            "key": "├─",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "lm",
+            "key": "├─  ",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "theme",
+            "key": "├─  ",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "icons",
+            "key": "╰─  ",
+            "keyColor": "magenta"
+        },
+        "break",
+        {
+            "type": "disk",
+            "key": "╭─",
+            "keyColor": "green"
+        },
+        {
+            "type": "brightness",
+            "key": "├─  ",
+            "keyColor": "green"
+        },
+        {
+            "type": "terminal",
+            "key": "├─",
+            "keyColor": "green"
+        },
+        {
+            "type": "terminalfont",
+            "key": "├─",
+            "keyColor": "green"
+        },
+        {
+            "type": "shell",
+            "key": "╰─",
+            "keyColor": "green"
+        },
+        "break",
+        {
+            "type": "host",
+            "key": "╭─",
+            "keyColor": "yellow"
+        },
+        {
+            "type": "cpu",
+            "key": "├─  ",
+            "format": "{1}", // Strips out extra frequency details to save horizontal space
+            "keyColor": "yellow"
+        },
+        {
+            "type": "gpu",
+            "key": "├─  ",
+            "format": "{2}", // Strips vendor/extra info to fit screen
+            "keyColor": "yellow"
+        },
+        {
+            "type": "memory",
+            "key": "├─  ",
+            "keyColor": "yellow"
+        },
+        {
+            "type": "uptime",
+            "key": "├─  ",
+            "keyColor": "yellow"
+        },
+        {
+            "type": "command",
+            "key": "╰─  ",
+            "keyColor": "yellow",
+            "text": "birth_install=$(stat -c %W /); current=$(date +%s); time_progression=$((current - birth_install)); days_difference=$((time_progression / 86400)); echo $days_difference days"
+        }
+    ]
+}
