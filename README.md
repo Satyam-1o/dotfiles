@@ -37,9 +37,3 @@ stow -t ~ niri kitty alacritty fish nvim btop fastfetch rofi noctalia shell git
 ```
 
 No stow? Add the package dir contents manually, e.g. `ln -s ~/dotfiles/niri/.config/niri ~/.config/niri`.
-
-## Secrets
-
-API keys and machine-local state are git-ignored on purpose
-(`fish/.config/fish/conf.d/tokenharbor.fish`, `fish_variables`, …).
-Never commit them — recreate them locally instead.
