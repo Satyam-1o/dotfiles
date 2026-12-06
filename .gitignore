@@ -3,5 +3,6 @@ fish/.config/fish/conf.d/tokenharbor.fish
 **/fish_variables
 **/service.json
 **/*.th-backup
+*.bak
 node_modules/
 **/.config/opencode/package-lock.json
